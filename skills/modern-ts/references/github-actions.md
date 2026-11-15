@@ -55,6 +55,14 @@ updates:
 
 Additional ecosystems can be added as needed, for example `docker` or `terraform`.
 
+## Manual Actions updates
+
+To check for updates of GitHub Actions, the following command can be used:
+
+```shell
+pnpx actions-up@latest --json > output.json
+```
+
 ## CodeQL
 
 CodeQL must be configured to run on the default branch and on pull requests, if the repository is public.
