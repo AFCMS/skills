@@ -8,7 +8,8 @@
   "oxc.enable.oxfmt": true,
   "oxc.fmt.configPath": "oxfmt.config.ts",
   "files.associations": {
-    "**/.github/workflows/*.{yml,yaml}": "github-actions-workflow"
+    "**/.github/workflows/*.{yml,yaml}": "github-actions-workflow",
+    "**/.github/workflows/actions.lock": "yaml"
   },
   "material-icon-theme.activeIconPack": "none",
   "[typescript]": {

@@ -1,17 +1,44 @@
 {
-  "name": "skills",
+  "name": "@afcms/skills",
   "version": "1.0.0",
-  "description": "",
-  "keywords": [],
+  "description": "AFCMS Skills",
+  "keywords": [
+    "skills"
+  ],
+  "homepage": "https://github.com/AFCMS/skills#readme",
+  "bugs": {
+    "url": "https://github.com/AFCMS/skills/issues"
+  },
   "license": "MIT",
-  "author": "",
+  "author": {
+    "name": "AFCMS",
+    "email": "afcm.contact@gmail.com",
+    "url": "https://afcms.dev"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AFCMS/skills.git"
+  },
+  "funding": [
+    {
+      "type": "github",
+      "url": "https://github.com/sponsors/AFCMS"
+    }
+  ],
   "files": [],
   "type": "module",
+  "sideEffects": false,
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
   "scripts": {
     "format": "oxfmt",
-    "format:check": "oxfmt --check"
+    "format:check": "oxfmt --check",
+    "prepare": "husky"
   },
   "devDependencies": {
+    "husky": "^9.1.7",
     "oxfmt": "^0.80.0"
   },
   "devEngines": {
