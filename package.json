@@ -25,7 +25,9 @@
       "url": "https://github.com/sponsors/AFCMS"
     }
   ],
-  "files": [],
+  "files": [
+    "skills"
+  ],
   "type": "module",
   "sideEffects": false,
   "publishConfig": {
@@ -35,9 +37,11 @@
   "scripts": {
     "format": "oxfmt",
     "format:check": "oxfmt --check",
-    "prepare": "husky"
+    "prepare": "husky",
+    "release": "bumpp"
   },
   "devDependencies": {
+    "bumpp": "^12.3.0",
     "husky": "^9.1.7",
     "oxfmt": "^0.80.0"
   },
