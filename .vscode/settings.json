@@ -92,5 +92,6 @@
     },
     "editor.wordBasedSuggestions": "off",
     "editor.defaultFormatter": "oxc.oxc-vscode"
-  }
+  },
+  "markdown.validate.enabled": true
 }
