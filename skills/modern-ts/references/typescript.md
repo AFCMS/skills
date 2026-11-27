@@ -13,3 +13,11 @@ https://e18e.dev/llms.txt
 ```shell
 pnpx @e18e/cli analyze --json > output.json
 ```
+
+# publint
+
+https://github.com/publint/publint
+
+```shell
+pnpx publint@latest > output.json
+```
